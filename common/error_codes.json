@@ -1,0 +1,12 @@
+{
+  "1000": "OK",
+  "2001": "unauthorized",
+  "2002": "no_access",
+  "2003": "not_found",
+  "2004": "locked",
+  "2005": "bad_index",
+  "2006": "internal",
+  "2007": "unavailable",
+  "2008": "conflict",
+  "2010": "bad_req"
+}

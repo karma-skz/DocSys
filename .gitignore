@@ -1,55 +1,20 @@
-# Prerequisites
-*.d
-
-# Object files
+# Build artifacts
+build/
 *.o
-*.ko
 *.obj
-*.elf
+.github/
+# Runtime artifacts
+run/
 
-# Linker output
-*.ilk
-*.map
-*.exp
+# Runtime data (NM and SS state)
+nm_data/
+ss_data/
 
-# Precompiled Headers
-*.gch
-*.pch
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+# SpecStory artifacts (ignore everywhere)
+.specstory/
+**/.specstory/
